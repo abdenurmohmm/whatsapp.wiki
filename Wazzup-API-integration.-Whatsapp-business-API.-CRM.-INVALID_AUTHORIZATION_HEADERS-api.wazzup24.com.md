@@ -47,4 +47,4 @@ $data = $response['response']['data'][0];
 
 
 
-Credit: https://www.webhostface.com/kb/knowledgebase/php-curl-examples/
+Credit: https://weichie.com/blog/curl-api-calls-with-php/
